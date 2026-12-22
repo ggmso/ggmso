@@ -9,14 +9,14 @@ I enjoy building practical systems that connect software, networks and real-worl
 | Project | Description | Technologies |
 | --- | --- | --- |
 | [Smart-Contract-Based Distributed Building Control](https://github.com/sensinglab/smart-contract-distributed-control) | Master's dissertation (18/20). Designed, implemented and experimentally evaluated a decentralized architecture for coordinating logical IoT devices across independent buildings on resource-constrained edge platforms. | Python, FastAPI, Algorand, openHAB, Raspberry Pi, Linux |
-| **Robot Explorer** | Built a remotely controlled robot with a team. The robot streams environmental readings over MQTT to a Node-RED dashboard and stores measurements in MongoDB. | Arduino GIGA R1 WiFi, MQTT, Node-RED, MongoDB |
-| **NurseTime** | Built a mobile web app for planning shifts, tracking shift exchanges and importing photographed rosters into a Google Calendar workflow. | JavaScript, Google Apps Script, Google Calendar |
+| [Robot Explorer](https://github.com/ggmso/iot-robotic-car) | Built a remotely controlled robot with a team. The robot streams environmental readings over MQTT to a Node-RED dashboard and stores measurements in MongoDB. | Arduino GIGA R1 WiFi, MQTT, Node-RED, MongoDB |
+| [NurseTime](https://github.com/ggmso/NurseTime) | Built a mobile web app for planning shifts, tracking shift exchanges and importing photographed rosters into a Google Calendar workflow. | JavaScript, Google Apps Script, Google Calendar |
 
 ## University team projects
 
 - [Group scheduling application](https://github.com/Fnvss/ES-LETI-1Sem-2022-Grupo-07) — I contributed to the Java scheduling logic and calendar interface for a tool that compares availability and helps teams plan recurring meetings.
 - [SIP telecommunications service](https://github.com/timso-iscte/IGRS23G8) — I contributed to the requirements models and direct-session diagrams for a group project covering registration, call handling and conferencing.
-- **Movie Database** — Group project on MongoDB aggregation and REST APIs. The portfolio version pairs the original Express backend with a reconstructed React interface.
+- [Movie Database](https://github.com/ggmso/movie-database-app) — Group project on MongoDB aggregation and REST APIs. The portfolio version pairs the original Express backend with a reconstructed React interface.
 
 ## Technical skills
 
