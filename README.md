@@ -14,6 +14,7 @@ I enjoy building practical systems that connect software, networks and real-worl
 
 ## University team projects
 
+- [IoT Sensors and Actuators](https://github.com/ggmso/iot-sensors-and-actuators) — A portfolio adaptation of SAIIOT group labs with Arduino LoRaWAN telemetry, Raspberry Pi Sense HAT indicators and a Python decoder. Offline tests exercise the data path with simulated sensors.
 - [Group scheduling application](https://github.com/Fnvss/ES-LETI-1Sem-2022-Grupo-07) — I contributed to the Java scheduling logic and calendar interface for a tool that compares availability and helps teams plan recurring meetings.
 - [SIP telecommunications service](https://github.com/timso-iscte/IGRS23G8) — I contributed to the requirements models and direct-session diagrams for a group project covering registration, call handling and conferencing.
 - [Movie Database](https://github.com/ggmso/movie-database-app) — Group project on MongoDB aggregation and REST APIs. The portfolio version pairs the original Express backend with a reconstructed React interface.
